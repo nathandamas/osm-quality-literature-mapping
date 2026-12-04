@@ -2,7 +2,7 @@
 
 Data, code and validation material for the paper
 
-> Antonio, N.D. and Camboim, S.P. *What collaborative mapping can teach about the quality of geospatial big data in the era of artificial intelligence*. Full paper submitted to the 33rd International Cartographic Conference (ICC 2027), Warsaw, Poland.
+> Antonio, N.D. and Camboim, S.P. *What collaborative mapping can teach about the quality of geospatial big data in the era of artificial intelligence*. Full paper submitted to the 33rd International Cartographic Conference (ICC 2027), Warsaw, Poland. DOI: 10.5281/zenodo.24835874
 
 Graduate Program in Geodetic Sciences (PPGCG), Federal University of Paraná (UFPR), Curitiba, Brazil.
 
