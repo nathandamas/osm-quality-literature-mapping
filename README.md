@@ -13,7 +13,7 @@ Graduate Program in Geodetic Sciences (PPGCG), Federal University of Paraná (UF
 - [Reproducing the results](#reproducing-the-results)
 - [Validation material](#validation-material)
 - [What is not included, and why](#what-is-not-included-and-why)
-- [Use of AI tools](#use-of-ai-tools)
+- [Declaration of AI use](#declaration-of-ai-use)
 - [Licence](#licence)
 - [Citation](#citation)
 - [Funding](#funding)
@@ -78,9 +78,11 @@ Figure 2 was finalised by the authors in QGIS from `qgis/dados/mapa_fig2.gpkg`, 
 - **Abstracts:** many are copyrighted. Records can be retrieved through the DOIs and titles in `data/level1/zotero_metadata.csv`.
 - **Personal file paths:** removed from all files.
 
-## Use of AI tools
+## Declaration of AI use
 
-Google Gemini Notebook (formerly NotebookLM) extracted the study characteristics. GPT-6.2 (ChatGPT) and Gemini 4 Neon checked the validation sample. Claude (Anthropic, Claude Opus 5.5) was used for code, data analysis, figures, reference checking, drafting and language editing. Model-extracted fields can contain errors; see the validation material and the limitations section of the paper.
+During the preparation of this work, the authors used Google Gemini Notebook to extract study characteristics, ChatGPT (GPT-6.2) and Gemini (Gemini 4 Neon) to check the validation sample, and Claude (Claude Opus 5.5) for helping with the code, format checking, and language editing and refining. After using these tools, the authors reviewed and edited the content as needed and take full responsibility for the content of the publication.
+
+Model-extracted fields can contain errors; see the validation material and the limitations section of the paper.
 
 ## Licence
 
@@ -97,7 +99,37 @@ The licences cover only the authors' own contributions. They do not cover:
 
 ## Citation
 
-See `CITATION.cff`. Please cite the paper when using this material.
+If you use this material, please cite the paper and the repository.
+
+**Paper**
+
+> Antonio, N.D. and Camboim, S.P. (submitted). What collaborative mapping can teach about the quality of geospatial big data in the era of artificial intelligence. Full paper submitted to the 33rd International Cartographic Conference (ICC 2027), Warsaw, Poland.
+
+**Repository (data and code)**
+
+> Antonio, N.D. and Camboim, S.P., 2026. Quality assessment in collaborative mapping: literature-mapping data and code. Version 1.0.0 [data set and code]. GitHub. https://github.com/nathandamas/osm-quality-literature-mapping
+
+BibTeX:
+
+```bibtex
+@unpublished{antonio_camboim_icc2027,
+  author = {Antonio, Nathan Damas and Camboim, Silvana Philippi},
+  title  = {What collaborative mapping can teach about the quality of geospatial big data in the era of artificial intelligence},
+  note   = {Full paper submitted to the 33rd International Cartographic Conference (ICC 2027), Warsaw, Poland},
+  year   = {2026}
+}
+
+@misc{antonio_camboim_2026_repository,
+  author       = {Antonio, Nathan Damas and Camboim, Silvana Philippi},
+  title        = {Quality assessment in collaborative mapping: literature-mapping data and code},
+  version      = {1.0.0},
+  year         = {2026},
+  howpublished = {GitHub},
+  url          = {https://github.com/nathandamas/osm-quality-literature-mapping}
+}
+```
+
+The same information is in [`CITATION.cff`](CITATION.cff), which GitHub shows as "Cite this repository". These references will be updated with the proceedings reference once the paper is published.
 
 ## Funding
 
