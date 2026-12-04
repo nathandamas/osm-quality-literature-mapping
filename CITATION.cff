@@ -11,6 +11,14 @@ authors:
     orcid: "https://orcid.org/0000-0003-3557-5341"
     affiliation: "Graduate Program in Geodetic Sciences (PPGCG), Federal University of Paraná (UFPR)"
 version: 1.0.0
+doi: "10.5281/zenodo.24835874"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.24835874"
+    description: "Zenodo archive of version 1.0.0"
+  - type: url
+    value: "https://github.com/nathandamas/osm-quality-literature-mapping"
+    description: "Source repository"
 date-released: "2026-12-04"
 license:
   - MIT

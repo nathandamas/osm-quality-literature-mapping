@@ -1,8 +1,12 @@
 # Quality assessment in collaborative mapping: literature-mapping data and code
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24835874.svg)](https://doi.org/10.5281/zenodo.24835874)
+
+Archived version (v1.0.0): https://doi.org/10.5281/zenodo.24835874
+
 Data, code and validation material for the paper
 
-> Antonio, N.D. and Camboim, S.P. *What collaborative mapping can teach about the quality of geospatial big data in the era of artificial intelligence*. Full paper submitted to the 33rd International Cartographic Conference (ICC 2027), Warsaw, Poland. DOI: 10.5281/zenodo.24835874
+> Antonio, N.D. and Camboim, S.P. *What collaborative mapping can teach about the quality of geospatial big data in the era of artificial intelligence*. Full paper submitted to the 33rd International Cartographic Conference (ICC 2027), Warsaw, Poland.
 
 Graduate Program in Geodetic Sciences (PPGCG), Federal University of Paraná (UFPR), Curitiba, Brazil.
 
@@ -107,7 +111,7 @@ If you use this material, please cite the paper and the repository.
 
 **Repository (data and code)**
 
-> Antonio, N.D. and Camboim, S.P., 2026. Quality assessment in collaborative mapping: literature-mapping data and code. Version 1.0.0 [data set and code]. GitHub. https://github.com/nathandamas/osm-quality-literature-mapping
+> Antonio, N.D. and Camboim, S.P., 2026. Quality assessment in collaborative mapping: literature-mapping data and code. Version 1.0.0 [data set and code]. Zenodo. https://doi.org/10.5281/zenodo.24835874
 
 BibTeX:
 
@@ -124,12 +128,13 @@ BibTeX:
   title        = {Quality assessment in collaborative mapping: literature-mapping data and code},
   version      = {1.0.0},
   year         = {2026},
-  howpublished = {GitHub},
-  url          = {https://github.com/nathandamas/osm-quality-literature-mapping}
+  publisher    = {Zenodo},
+  doi          = {10.5281/zenodo.24835874},
+  url          = {https://doi.org/10.5281/zenodo.24835874}
 }
 ```
 
-The same information is in [`CITATION.cff`](CITATION.cff), which GitHub shows as "Cite this repository". These references will be updated with the proceedings reference once the paper is published.
+The source code is developed at https://github.com/nathandamas/osm-quality-literature-mapping; version 1.0.0 is archived at https://doi.org/10.5281/zenodo.24835874. The same information is in [`CITATION.cff`](CITATION.cff), which GitHub shows as "Cite this repository". These references will be updated with the proceedings reference once the paper is published.
 
 ## Funding
 
