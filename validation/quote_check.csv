@@ -1,0 +1,248 @@
+model,n,field,q,page,status,cov,best_page,reported_page,page_ok
+GPT,2,A_type,"This paper documents and analyzes the events that led to the implementation of the rate limit, aiming to understand better through these events the factors influencing OSM’s resilience and vulnerability.",1,found,1.0,1.0,1.0,True
+GPT,2,A_families,13 new accounts (identified here based on bans and changeset comments) responsible for 279 changesets,2,found,1.0,2.0,2.0,True
+GPT,2,A_area,"distorting entities across Israel (see Fig. 1b), and even altering coastlines in Lebanon, Turkey, Cyprus, Greece, Egypt, and the Gaza Strip itself",2,found,1.0,2.0,2.0,True
+GPT,3,A_type,"Semantic indicates how well the nodes within each cell are attributed, i.e. how many nodes are given attributes per individual cell on average.",7,found,1.0,7.0,7.0,True
+GPT,3,A_families,"the total number of given nodes (TNN), the mean number of the attributes (MNA), the number of contributing users (NCU), and the mean version number of nodes (MVN)",7,found,1.0,7.0,7.0,True
+GPT,3,A_iso,"Cells with values of 0% contain no attributes for the contained features, therefore contributions, which are not given any attributes to describe them, lack of sufficient semantic description",7,found,1.0,7.0,7.0,True
+GPT,3,A_area,"The greater urban area of Stuttgart, Germany, which contains both urban and rural areas, was selected as a case-study.",16,found,1.0,16.0,16.0,True
+GPT,4,A_type,high-density grid cells (whose OSM building data were almost complete) were extracted and analyzed through a simple clustering method,1,found,1.0,1.0,1.0,True
+GPT,4,A_families,"The tenet of our study was to employ two quality indicators, i.e. building count (Gröchenig et al. 2013, Barron et al. 2014, Fan 2016) and building density (Zhou 2018)",1,found,1.0,1.0,1.0,True
+GPT,4,A_iso,"their building densities were equal to 0%, which indicated that the OSM building dataset in China was far from being complete.",1,found,1.0,1.0,1.0,True
+GPT,4,A_area,the numbers of OSM building data from 2012 to 2017 were calculated in terms of both provincial- and prefecture-level divisions in China,1,found,1.0,1.0,1.0,True
+GPT,5,A_type,"The reliability levels of each contributor in the three cities of Tehran, Tabriz, and Zahedan are computed and updated in each iteration based on the proposed model.",4,found,1.0,4.0,4.0,True
+GPT,5,A_families,"However, in this paper, some existing methods are used to compute the similarity of two consecutive versions to complement this model.",4,found,1.0,4.0,4.0,True
+GPT,5,A_area,"Therefore, ten cities are chosen from various areas of Iran.",3,found,1.0,3.0,3.0,True
+GPT,6,A_type,"For the second source, we use historical quarterly-snapshot OSM-QA-Tiles for quantifying where and what the corporate editors are editing on the map.",5,found,1.0,5.0,5.0,True
+GPT,6,A_families,"Figure 4 shows the relative quantity of edits to buildings, kilometers of road, points of interest, and amenities per team per year",10,found,1.0,10.0,10.0,True
+GPT,6,A_area,Figure 3 shows the global footprint of the 10 corporate editing teams.,9,found,1.0,9.0,9.0,True
+GPT,7,A_type,"Für die Qualitätsanalyse der OSM-Daten werden verschiedene intrinsische Untersuchungen durchgeführt.""",p4,found,1.0,4.0,4.0,True
+GPT,7,A_families,"Bei der intrinsischen Qualitätsuntersuchung wurden die Objektanzahl, die Straßenlänge und die Objektdichte in den verschiedenen Jahren von 2007 bis 2021 für den Stadt- und Landkreis Karlsruhe untersucht.""",p5,partial,0.79,5.0,5.0,True
+GPT,7,A_iso,"So wird u. a. der zeitliche Zuwachs an vorhandenen OSM-Objekten innerhalb des Untersuchungsgebiets berücksichtigt, um die historische Entwicklung und Vollständigkeit der Daten darzustellen.""",p4,found,1.0,4.0,4.0,True
+GPT,7,A_area,"Beispielhaft wurden die OSM-Daten der Region Karlsruhe (Stadt- und Landkreis) zunächst auf ihre Qualität untersucht""",p9,found,1.0,9.0,9.0,True
+GPT,8,A_type,"Due to the unavailability of ground-truth data for the selected features, we adopted the following ways to validate the findings.",p10,found,1.0,10.0,10.0,True
+GPT,8,A_families,"Second, we exploited intrinsic properties, like number of tags, version, and mapper’s reputation, to extract a data set for the validation process.",p10,found,1.0,10.0,10.0,True
+GPT,8,A_iso,"According to the extracted entities, the classifier showed that 72.5% of the entities have an appropriate classification.",p12,found,1.0,12.0,12.0,True
+GPT,8,A_area,The entities are extracted from the ten most densly populated cities in Germany,p7,found,1.0,7.0,7.0,True
+GPT,9,A_type,We place objects and completeness statements randomly in a 1000×1000 space,p9,found,1.0,9.0,9.0,True
+GPT,9,A_area,We place objects and completeness statements randomly in a 1000×1000 space,p9,found,1.0,9.0,9.0,True
+GPT,10,A_type,"Intrinsic measures and indicators, which do not require comparison with authoritative data, are adopted.",p2,found,1.0,2.0,2.0,True
+GPT,10,A_families,The mathematical condition for the detection of sliver polygons is the ratio of the polygon perimeter to the square root of the polygon area,p5,found,1.0,5.0,5.0,True
+GPT,10,A_iso,A GIS tool that assesses attribute completeness and consistency based on topo-semantic checks for derived OSM data was developed in ArcGIS.,p19,found,1.0,19.0,19.0,True
+GPT,10,A_area,"Six European cities—Athens, Berlin, Paris, Utrecht, Vienna, and Zurich—were selected for the case study.",p10,found,1.0,9.0,10.0,True
+GPT,12,A_type,This article explores the role and effects of large-scale data production events in the history of the OSM project,p16,found,1.0,16.0,16.0,True
+GPT,12,A_families,"The cumulative number of operations was calculated per month and cell, producing the basic information for the curve fitting procedure.",p5,found,1.0,5.0,5.0,True
+GPT,12,A_area,In this article we identify such events via a global analysis of the entire history of contributions to the OSM database.,p2,found,1.0,2.0,2.0,True
+GPT,13,A_type,The evaluation process of comparing the generated LU map with the GMESUA data at three levels verifies that this approach can be applied to achieve LU maps at acceptable accuracies.,14,found,1.0,14.0,14.0,True
+GPT,13,A_area,"An exemplary area within the central part of the city of Vienna, Austria, was selected.",5,found,1.0,5.0,5.0,True
+GPT,14,A_type,the number of edits and active contributors exhibited the strongest positive associations.,34,found,1.0,34.0,34.0,True
+GPT,14,A_families,the number of edits and active contributors exhibited the strongest positive associations.,34,found,1.0,34.0,34.0,True
+GPT,14,A_iso,The results indicate that the overall completeness of the OSM building data across China is 1.43%.,14,found,1.0,14.0,14.0,True
+GPT,14,A_area,"We applied the standard Two-Way Area Overlap (TWAO) matching method to conduct the first unified, nationwide assessment of OSM building completeness across 320 Chinese cities.",4,found,1.0,4.0,4.0,True
+GPT,16,A_type,"However, the correlations between metadata (such as the number of contributors, versions, and days since the last edit) and attribute correctness are typically not statistically significant.",2,found,1.0,2.0,2.0,True
+GPT,16,A_families,"metadata (such as the number of contributors, versions, and days since the last edit)",2,found,1.0,2.0,2.0,True
+GPT,16,A_iso,"In our sample data, both attribute and positional accuracy are reasonably good. However, a more significant issue is incompleteness, which includes missing and poorly mapped features and attributes.",2,found,1.0,2.0,2.0,True
+GPT,16,A_area,"In our study, we focused on assessing the extrinsic data quality of the city of Brno in the Czech Republic.",1,found,1.0,1.0,1.0,True
+GPT,17,A_type,The data of the experienced mapper is expected to be of high quality and can therefore be used as the reference data set to conduct the data quality assessment.,4,found,1.0,4.0,4.0,True
+GPT,17,A_families,Table 1: Identified Buildings and Experience in OSM of the Remote Mappers,5,found,1.0,5.0,5.0,True
+GPT,17,A_iso,Furthermore the positional accuracy was investigated by calculating the centroid distance of the features in both data sets,7,found,1.0,7.0,7.0,True
+GPT,17,A_area,"With this partner organization being based in Kathmandu in the Federal Democratic Republic of Nepal, Kathmandu also is the research area of this paper.",3,found,1.0,3.0,3.0,True
+GPT,15,A_type,"The filling of the names in OMS is optional. As such, empty fields were observed for some categories.",8,found,1.0,8.0,8.0,True
+GPT,15,A_families,It allowed the evaluation of the completeness of this attribute of road axes in said sample space.,8,found,1.0,8.0,8.0,True
+GPT,15,A_iso,"We used the cartographic quality indicators of positional accuracy, thematic accuracy, and completeness to validate vector files from OSM.",1,found,1.0,1.0,1.0,True
+GPT,15,A_area,"The study area is located in Salvador (BA), Brazil, with a population of approximately 2.9 million people",5,found,1.0,5.0,5.0,True
+GPT,18,A_type,"In this paper, we have tried to assess the quality of linear VGI features in Tehran, Iran, by comparing them with reference data.",p5,found,1.0,5.0,5.0,True
+GPT,18,A_iso,"The proposed method consists of three main phases: Matching between VGI and reference data, assessing data completeness, assessing positional accuracy.",p5,found,1.0,5.0,5.0,True
+GPT,18,A_area,"In this case the reference data are the ones which are produced by the organizations and the VGI maps is the OSM data, both for Iran, Tehran.",p2,found,1.0,2.0,2.0,True
+GPT,21,A_type,Figure 3 showed that approximately 61.8% of the entire study site was covered by relevant OSM data used as labels.,p6,found,1.0,6.0,6.0,True
+GPT,21,A_families,"Training data, labels for the supervised classification were extracted from OSM where certain tags were associated to 13 CLC classes",p2,found,1.0,2.0,2.0,True
+GPT,21,A_iso,"Availability of existing OSM labels used as training data and product, as a fraction of the country’s total area",p4,found,1.0,4.0,4.0,True
+GPT,21,A_area,The dataset is provided as individual GeoTIFF files (one per EU country plus the UK) at 10 m spatial resolution.,p3,found,0.88,3.0,3.0,True
+GPT,22,A_type,This study analyzed if and how a local building import task can help to engage students and targeted community groups in OSM participation and retention.,p16,found,1.0,16.0,16.0,True
+GPT,22,A_families,"A contributor’s activity was measured by the total number of edits (including geometry changes, feature additions, modifications and deletions) observed in all changesets of the user",p5,found,1.0,5.0,5.0,True
+GPT,22,A_area,Figure 8 shows the worldwide spatial distribution of changesets submitted by community users,p14–p15,found,0.9,14.0,14.0,True
+GPT,23,A_type,"The comparison confirms the high accuracy, level of detail, and completeness of the mapped OSM data in the focus area.",p9,found,1.0,9.0,9.0,True
+GPT,23,A_families,An analysis of the currentness of OSM building data in Sudan indicates that a surge in mapping events since April 2023 has enormously improved the data’s currentness.,p3,found,1.0,3.0,3.0,True
+GPT,23,A_iso,"In Sudan, OSM data completeness has been shown to be too low to be fit for use across large areas of the country",p10,found,1.0,10.0,10.0,True
+GPT,23,A_area,We use qualitative methods to understand the opportunities and limitations of expanding OSM data in Sudan to enable IbF for early action decision-making,p4,found,1.0,4.0,4.0,True
+GPT,19,A_type,We have also analyzed the areas of overlap to identify eventual existing inconsistencies;,p3,found,1.0,3.0,3.0,True
+GPT,19,A_families,We have explored the three polygon based OSM datasets defined in the previous section in terms of nomenclature and area of coverage.,p3,found,1.0,3.0,3.0,True
+GPT,19,A_iso,OSM datasets revealed remarkable results in terms of classification accuracy with a global value of 76.7%.,p8,found,1.0,8.0,8.0,True
+GPT,19,A_area,"The defined study site is Continental Portugal, located in the southwestern side of Europe, which is constituted with 18 districts and 278 municipalities",p2,found,1.0,2.0,2.0,True
+GPT,20,A_type,The extrinsic quality results were then analyzed with intrinsic quality indicators to explore the possibility of using trust as proxies for OSM quality assessment,p59,found,1.0,59.0,59.0,True
+GPT,20,A_families,"Provenance attributes, including version and last modified date, were collected for the statistical analysis as the next step.",p48,found,1.0,48.0,48.0,True
+GPT,20,A_iso,"This study evaluated the extrinsic quality of the Canadian OSM street networks in terms of completeness, positional accuracy, attribute accuracy and semantic accuracy.",p59,found,1.0,59.0,59.0,True
+GPT,20,A_area,"The study area here is the Census Metropolitan Area (CMA) of London, Ontario, Canada",p30,found,1.0,30.0,30.0,True
+GPT,24,A_type,"we aim to use a random forest classifier to reconstruct an extrinsic metric capturing the spatial shape accuracy of objects, using intrinsic indicators of the object as inputs.",p2,found,1.0,2.0,2.0,True
+GPT,24,A_families,ragl (right-angle) is the number of right angles in the polygon (with a small tolerance).,p3,found,1.0,3.0,3.0,True
+GPT,24,A_iso,we compute radial distances between homologous buildings to measure the similarity of their shapes.,p6,found,1.0,6.0,6.0,True
+GPT,24,A_area,"The first study area is a rectangular zone in the Val-de-Marne department in France, represented on Figure 1.",p4,found,1.0,4.0,4.0,True
+GPT,25,A_type,All building footprints were created by the authors beforehand.,p7,found,1.0,7.0,7.0,True
+GPT,25,A_area,We could have opted to use real-life OSM and governmental building footprints.,p10,found,1.0,10.0,10.0,True
+GPT,26,A_type,"Second, we investigated the relationship between Keßler and de Groot’s five trust indicators and the public NM data.",p4,found,1.0,4.0,4.0,True
+GPT,26,A_families,"On the other hand, the four indicators of versions, users, tag revisions, and rollbacks were statistically significant at 1% level in all three categories for thematic accuracy.",p7,found,0.88,7.0,7.0,True
+GPT,26,A_iso,The relationship between the five trust indicators and positional and thematic accuracy was examined using multiple regression analyses for all 6903 OSM-NM data in six instances,p7,found,1.0,7.0,7.0,True
+GPT,26,A_area,"In our study, we used OSM data of names for mountain peaks in Japan to evaluate these five indicators.",p4,found,0.81,4.0,4.0,True
+GPT,27,A_type,As the article is constructed from an analysis of the outputs of a survey and two workshops involving members of NMAs,p2,found,1.0,2.0,2.0,True
+GPT,27,A_area,The discussion below is based on the responses from these 23 organizations which arose from 19 countries (Table 1).,p2,found,1.0,2.0,2.0,True
+GPT,28,A_type,Section 3 provides an overview and summarizes the findings of previously conducted OSM research.,2,found,1.0,2.0,2.0,True
+GPT,28,A_families,"Additionally, Figure 2 illustrates the significant difference between the number of “one-time-only” contributors [7] who created only one changeset and contributors who performed several edits in the OSM database.",12,found,1.0,12.0,12.0,True
+GPT,28,A_area,"When analyzing all created changesets of the OSM project, the increase in monthly volunteer numbers over the past few years and the consistencies in data contributions",13,found,1.0,13.0,13.0,True
+GPT,29,A_type,Evaluation criteria of the model output are the validity of the format and the semantic accuracy of the extracted information.,3,found,1.0,3.0,3.0,True
+GPT,29,A_families,"list of tags that tend to appear in combination with the current bundle frequently, as extracted from the OSM database.",2,found,1.0,2.0,2.0,True
+Gemini,2,A_type,"This paper documents and analyzes the events that led to the implementation of the rate limit, aiming to understand better through these events the factors influencing OSM's resilience and vulnerability.",1,found,0.89,1.0,1.0,True
+Gemini,2,A_area,"deleting large portions of Tel Aviv (see Fig. 1a), distorting entities across Israel (see Fig. 1b), and even altering coastlines in Lebanon, Turkey, Cyprus, Greece, Egypt, and the Gaza Strip",2,found,1.0,2.0,2.0,True
+Gemini,3,A_type,This study aims to analyze spatio-temporal patterns of contributions in OSM by proposing a contribution index (CI) in order to investigate the dynamism of OSM.,1,found,1.0,1.0,1.0,True
+Gemini,3,A_families,"such as the total number of given nodes (TNN), the mean number of the attributes (MNA), the number of contributing users (NCU), and the mean version number of nodes (MVN).",7,found,1.0,7.0,7.0,True
+Gemini,3,A_area,"The chosen study area is the metropolitan area of Stuttgart, the capital of the Baden-Wuerttemberg state of Germany, and its surroundings (see Figure 1).",3,found,0.86,3.0,3.0,True
+Gemini,4,A_type,"The tenet of our study was to employ two quality indicators, i.e. building count (Gröchenig et al. 2013, Barron et al. 2014, Fan 2016) and building density (Zhou 2018)",1,found,1.0,1.0,1.0,True
+Gemini,4,A_families,"employ two quality indicators, i.e. building count (Gröchenig et al. 2013, Barron et al. 2014, Fan 2016) and building density (Zhou 2018)",1,found,1.0,1.0,1.0,True
+Gemini,4,A_iso,"their building densities were equal to 0%, which indicated that the OSM building dataset in China was far from being complete.",1,found,1.0,1.0,1.0,True
+Gemini,4,A_area,"First, the numbers of OSM building data from 2012 to 2017 were calculated in terms of both provincial- and prefecture-level divisions in China",1,found,1.0,1.0,1.0,True
+Gemini,5,A_type,"To achieve this aim, a contributor's reliability model is suggested based on effective parameters that can be used to intrinsically assess the VGI quality.",1,found,0.86,1.0,1.0,True
+Gemini,5,A_families,The number of edits and modifications on a version after it is created affects the reliability level of its user.,2,found,1.0,2.0,2.0,True
+Gemini,5,A_area,"Therefore, ten cities are chosen from various areas of Iran.",3,found,1.0,3.0,3.0,True
+Gemini,6,A_type,we explore the influence these corporate editors are having on the map by first considering the history of corporate involvement in the community and then analyzing historical quarterly-snapshot OSM-QA-Tiles,1,found,1.0,1.0,1.0,True
+Gemini,6,A_families,"metadata including the name of the mapper that most recently edited it, the timestamp of this edit, and the current version number of the building",5,found,1.0,5.0,5.0,True
+Gemini,6,A_area,"Cumulatively, millions of corporate edits have a global footprint, but corporations vary in geographic reach, edit types, and quantity.",1,found,1.0,1.0,1.0,True
+Gemini,7,A_type,Vor der raumzeitlichen Analyse werden die Daten mittels einer intrinsischen Untersuchung auf ihre Qualität überprüft.,9,found,1.0,9.0,9.0,True
+Gemini,7,A_families,"Bei der intrinsischen Qualitätsuntersuchung wurden die Objektanzahl, die Straßenlänge und die Objektdichte in den verschiedenen Jahren von 2007 bis 2021 für den Stadt- und Landkreis Karlsruhe untersucht.",5,partial,0.79,5.0,5.0,True
+Gemini,7,A_iso,"So wird u. a. der zeitliche Zuwachs an vorhandenen OSM-Objekten innerhalb des Untersuchungsgebiets berücksichtigt, um die historische Entwicklung und Vollständigkeit der Daten darzustellen.",4,found,1.0,4.0,4.0,True
+Gemini,7,A_area,Die in diesem Beitrag vorgestellten Beispiele beziehen sich auf den Stadt- und Landkreis Karlsruhe.,1,found,1.0,1.0,1.0,True
+Gemini,8,A_type,"Due to the unavailability of ground-truth data for the selected features, we adopted the following ways to validate the findings.",10,found,1.0,10.0,10.0,True
+Gemini,8,A_families,"In the learning process, we applied the Apriori algorithm (Agrawal and Srikant, 1994) to investigate the frequent topological relations that describe each class.",7,found,1.0,7.0,7.0,True
+Gemini,8,A_iso,"According to the extracted entities, the classifier showed that 72.5% of the entities have an appropriate classification.",12,found,1.0,12.0,12.0,True
+Gemini,8,A_area,The entities are extracted from the ten most densly populated cities in Germany to ensure active mapper communities and acceptable quality levels.,7,partial,0.68,7.0,7.0,True
+Gemini,9,A_type,"Each time, we compare the runtime for completeness area calculation plus answer classification with the runtime for query evaluation.",9,found,1.0,9.0,9.0,True
+Gemini,9,A_area,"We place objects and completeness statements randomly in a 1000x1000 space, where completeness statements are rectangles with a random edge length between 1 and 200",9,found,0.82,9.0,9.0,True
+Gemini,10,A_type,"Intrinsic measures and indicators, which do not require comparison with authoritative data, are adopted.",2,found,1.0,2.0,2.0,True
+Gemini,10,A_families,External logical consistency concerns the study of the validity of a spatial entity by combining the topological relationships and the semantics (topo-semantic relations).,5,found,1.0,5.0,5.0,True
+Gemini,10,A_iso,A custom tool designed and developed in ArcGIS assesses violations of topo-semantic consistency and evaluates attribute completeness.,2,found,1.0,2.0,2.0,True
+Gemini,10,A_area,"Data from OpenStreetMap (OSM), one of the most popular collaborative projects, are evaluated for six European cities: Athens, Berlin, Paris, Utrecht, Vienna, and Zurich.",1,found,1.0,1.0,1.0,True
+Gemini,12,A_type,In this article we utilize a novel procedure to identify such large-scale data production events in the history of OpenStreetMap and analyze their patterns.,1,found,1.0,1.0,1.0,True
+Gemini,12,A_families,"The cumulative number of operations was calculated per month and cell, producing the basic information for the curve fitting procedure.",5,found,1.0,5.0,5.0,True
+Gemini,12,A_area,In this article we identify such events via a global analysis of the entire history of contributions to the OSM database.,2,found,1.0,2.0,2.0,True
+Gemini,13,A_type,"To evaluate the proposed approach, the results are compared with the Global Monitoring for Environment and Security Urban Atlas (GMESUA) data.",p2,found,1.0,2.0,2.0,True
+Gemini,13,A_area,"An exemplary area within the central part of the city of Vienna, Austria, was selected.",p5,found,1.0,5.0,5.0,True
+Gemini,14,A_type,this study utilized the 2023 MAPWORLD dataset China's official authoritative geographic information source-as a benchmark to conduct a high-precision evaluation of OSM building completeness across 320 Chinese cities.,p2,partial,0.75,2.0,2.0,True
+Gemini,14,A_families,"Consistent with Linus's law (Haklay et al., 2010), the number of edits and active contributors exhibited the strongest positive associations.",p34,found,0.83,34.0,34.0,True
+Gemini,14,A_iso,The results indicate that the overall completeness of the OSM building data across China is 1.43%.,p14,found,1.0,14.0,14.0,True
+Gemini,14,A_area,conduct a high-precision evaluation of OSM building completeness across 320 Chinese cities.,p2,partial,0.7,2.0,2.0,True
+Gemini,16,A_type,"However, the correlations between metadata (such as the number of contributors, versions, and days since the last edit) and attribute correctness are typically not statistically significant.",p2,found,1.0,2.0,2.0,True
+Gemini,16,A_families,"correlations between metadata (such as the number of contributors, versions, and days since the last edit) and attribute correctness",p2,found,1.0,2.0,2.0,True
+Gemini,16,A_iso,"We also assessed the positional accuracy of the data. Each amenity was evaluated separately, revealing average positional errors ranging from 2.63 meters to 4.02 meters.",p2,found,1.0,2.0,2.0,True
+Gemini,16,A_area,"In our study, we focused on assessing the extrinsic data quality of the city of Brno in the Czech Republic.",p1,found,1.0,1.0,1.0,True
+Gemini,17,A_type,The data of the experienced mapper is expected to be of high quality and can therefore be used as the reference data set to conduct the data quality assessment.,p4,found,1.0,4.0,4.0,True
+Gemini,17,A_families,Investigation of OSM experience and data contribution of remote mappers,p4,NOT_IN_PDF,0.0,,4.0,
+Gemini,17,A_iso,allows the evaluation of how similar the two compared features are regarding their positional accuracy and shape,p5,found,1.0,5.0,5.0,True
+Gemini,17,A_area,"With this partner organization being based in Kathmandu in the Federal Democratic Republic of Nepal, Kathmandu also is the research area of this paper.",p3,found,1.0,3.0,3.0,True
+Gemini,15,A_type,The reference map used for this study forms part of the cartographic and cadastral system of the municipality (SICAD).,p5,found,1.0,5.0,5.0,True
+Gemini,15,A_iso,"We used the cartographic quality indicators of positional accuracy, thematic accuracy, and completeness to validate vector files from OSM.",p1,found,1.0,1.0,1.0,True
+Gemini,15,A_area,"The study area is located in Salvador (BA), Brazil, with a population of approximately 2.9 million people (2017).",p5,found,1.0,5.0,5.0,True
+Gemini,20,A_type,The main objective of this study is to assess the extrinsic quality of OSM street networks in Canada and evaluate the feasibility of intrinsic quality assessment using OSM metadata.,47,found,1.0,47.0,47.0,True
+Gemini,20,A_families,"It is presumed that there is a relationship between selected quality measures and quality indicators, namely version, source and last modified date.",47,found,1.0,47.0,47.0,True
+Gemini,20,A_iso,"This study evaluated the extrinsic quality of the Canadian OSM street networks in terms of completeness, positional accuracy, attribute accuracy and semantic accuracy.",59,found,1.0,59.0,59.0,True
+Gemini,20,A_area,This research focuses on the quality of OSM in Canada.,47,found,1.0,47.0,47.0,True
+Gemini,18,A_type,"In this paper, we have tried to assess the quality of linear VGI features in Tehran, Iran, by comparing them with reference data.",p5,found,1.0,5.0,5.0,True
+Gemini,18,A_iso,"The proposed method consists of three main phases: Matching between VGI and reference data, assessing data completeness, assessing positional accuracy.",p5,found,1.0,5.0,5.0,True
+Gemini,18,A_area,"In this paper, we have tried to assess the quality of linear VGI features in Tehran, Iran, by comparing them with reference data.",p5,found,1.0,5.0,5.0,True
+Gemini,21,A_type,Using an independent reference data set consisting of 4616 reference points an overall accuracy of 89% was achieved for the EU OSMlanduse product.,p3,found,1.0,3.0,3.0,True
+Gemini,21,A_area,The dataset29 is provided as individual GeoTIFF files (one per EU country plus the UK) at 10 m spatial resolution.,p3,found,1.0,3.0,3.0,True
+Gemini,22,A_type,This paper presents the results of a study that explored if and how an OpenStreetMap (OSM) data import task can contribute to OSM community growth.,p1,found,1.0,1.0,1.0,True
+Gemini,22,A_area,"The research presented in this study describes experiences with a local OSM data import in Miami-Dade County, Florida.",p2,found,1.0,2.0,2.0,True
+Gemini,23,A_type,We use qualitative methods to understand the opportunities and limitations of expanding OSM data in Sudan to enable IbF for early action decision-making,p4,found,1.0,4.0,4.0,True
+Gemini,23,A_area,We use qualitative methods to understand the opportunities and limitations of expanding OSM data in Sudan to enable IbF for early action decision-making,p4,found,1.0,4.0,4.0,True
+Gemini,19,A_type,"Using the Corine Land Cover database as reference and continental Portugal as the study area, we establish a possible correspondence between both classification nomenclatures",p1,found,1.0,1.0,1.0,True
+Gemini,19,A_families,"Before deducting the overlapping areas, the three OSM datasets were also intersected to identify existing classification inconsistencies in those areas.",p4,found,1.0,4.0,4.0,True
+Gemini,19,A_iso,evaluate the quality of OpenStreetMap polygon features classification against Corine Land Cover classes from level 1 nomenclature,p1,found,1.0,1.0,1.0,True
+Gemini,19,A_area,"The defined study site is Continental Portugal, located in the southwestern side of Europe, which is constituted with 18 districts and 278 municipalities",p2,found,1.0,2.0,2.0,True
+Gemini,24,A_type,"we aim to use a random forest classifier to reconstruct an extrinsic metric capturing the spatial shape accuracy of objects, using intrinsic indicators of the object as inputs.",p2,found,1.0,2.0,2.0,True
+Gemini,24,A_families,Some of these indicators (such as granularity or compactness) are cited in the literature as relevant indicators for quality,p3,found,1.0,3.0,3.0,True
+Gemini,24,A_iso,"Specifically, we use the radial distance to measure shape accuracy of an OSM building with respect to the shape of its homologous feature issued from authoritative building datasets.",p1,found,1.0,1.0,1.0,True
+Gemini,24,A_area,"The first study area is a rectangular zone in the Val-de-Marne department in France, represented on Figure 1.",p4,found,1.0,4.0,4.0,True
+Gemini,25,A_type,"Using an online experiment, we investigated how import speed and accuracy is affected by volunteer experience and partitioning of the micro-task.",p2,found,1.0,2.0,2.0,True
+Gemini,25,A_iso,The building footprints our volunteers assessed were created by the researchers.,p10,found,1.0,10.0,10.0,True
+Gemini,25,A_area,We could have opted to use real-life OSM and governmental building footprints.,p10,found,1.0,10.0,10.0,True
+Gemini,26,A_type,"Second, we investigated the relationship between Keßler and de Groot's five trust indicators and the public NM data.",p4,found,0.81,4.0,4.0,True
+Gemini,26,A_families,"Keßler and de Groot (2013) proposed trust indicator model includes five VGI-specific indicators: versions, users, confirmations, tag corrections, and rollbacks.",p4,partial,0.56,4.0,4.0,True
+Gemini,26,A_iso,"For both thematic and positional accuracy, we extracted the single public NM datum with the most similar name to a specific OSM-NM one in a 200 m radius.",p4,found,1.0,4.0,4.0,True
+Gemini,26,A_area,"In our study, we used OSM data of names for mountain peaks in Japan to evaluate these five indicators.",p4,found,0.81,4.0,4.0,True
+Gemini,27,A_type,"The survey and workshops that underpin this article sought to better understand the practices, experiences and needs of national mapping agencies concerning VGI",p14,found,1.0,14.0,14.0,True
+Gemini,27,A_iso,This latter estimate was inferred from studies on geometrical accuracy (Girres and Touya 2010; Haklay 2010),p4,found,1.0,4.0,4.0,True
+Gemini,27,A_area,The discussion below is based on the responses from these 23 organizations which arose from 19 countries (Table 1).,p2,found,1.0,2.0,2.0,True
+Gemini,28,A_type,"This paper presents a comprehensive overview of the latest developments in VGI research, focusing on its collaboratively collected geodata and corresponding contributor patterns.",p1,found,1.0,1.0,1.0,True
+Gemini,28,A_families,Section 3 provides an overview and summarizes the findings of previously conducted OSM research.,p2,found,1.0,2.0,2.0,True
+Gemini,28,A_iso,"In our study, we provided a comprehensive overview about the recent research projects in the field of VGI with a strong focus on the OSM project.",p21,found,1.0,21.0,21.0,True
+Gemini,28,A_area,"In our study, we provided a comprehensive overview about the recent research projects in the field of VGI with a strong focus on the OSM project.",p21,found,1.0,21.0,21.0,True
+Gemini,29,A_type,"This is achieved through the development of Spot, a robust natural language interface tailored explicitly for querying OSM data, finding Spots, combinations of objects in the public space.",p1,found,1.0,1.0,1.0,True
+Gemini,29,A_families,"The current project goal is to construct a functional prototype for use in investigative journalism with a broad, but finite set of possible query structures.",p3,found,1.0,3.0,3.0,True
+Gemini,29,A_iso,Evaluation criteria of the model output are the validity of the format and the semantic accuracy of the extracted information.,p3,found,1.0,3.0,3.0,True
+Gemini,29,A_area,"The current project goal is to construct a functional prototype for use in investigative journalism with a broad, but finite set of possible query structures.",p3,found,1.0,3.0,3.0,True
+GPT,2,B,the factors influencing OSM’s resilience and vulnerability,,found,1.0,1.0,,
+GPT,2,B,the Gaza Strip itself,,found,1.0,2.0,,
+GPT,3,B,the total number of given nodes (TNN),,found,1.0,7.0,,
+GPT,3,B,Cells with values of 0% contain no attributes for the contained features,,found,1.0,7.0,,
+GPT,4,B,the OSM building dataset in China was far from being complete,,found,1.0,1.0,,
+GPT,5,B,the reliability level of each user,,found,1.0,4.0,,
+GPT,5,B,spatial or thematic similarity,,found,1.0,2.0,,
+GPT,5,B,Time between two consecutive versions of a feature,,found,1.0,2.0,,
+GPT,6,B,where and what the corporate editors are editing on the map,,found,1.0,5.0,,
+GPT,6,B,Figure 3 shows the global footprint of the 10 corporate editing teams,,found,1.0,9.0,,
+GPT,7,B,historische Entwicklung und Vollständigkeit der Daten darzustellen,,found,1.0,4.0,,
+GPT,8,B,"number of tags, version, and mapper’s reputation",,found,1.0,10.0,,
+GPT,8,B,72.5% classification accuracy,,found,1.0,8.0,,
+GPT,9,B,We place objects and completeness statements randomly in a 1000×1000 space,,found,1.0,9.0,,
+GPT,10,B,The percentage of sliver polygons is also reported,,found,1.0,5.0,,
+GPT,10,B,"Excluding outliers, an average position error was estimated at four meters",,found,1.0,20.0,,
+GPT,12,B,The cumulative number of operations was calculated per month and cell,,found,1.0,5.0,,
+GPT,13,B,comparing the generated LU map with the GMESUA data at three levels,,found,1.0,14.0,,
+GPT,14,B," (pp. 7, 17), both statistically associated with reference-based completeness. The authors acknowledge that other quality dimensions ",,NOT_IN_PDF,0.0,,,
+GPT,15,B,It allowed the evaluation of the completeness of this attribute of road axes in said sample space.,,found,1.0,8.0,,
+GPT,15,B,flaws in the topological structure of reference axes,,found,1.0,14.0,,
+GPT,16,B,"the number of contributors, versions, and days since the last edit",,found,1.0,2.0,,
+GPT,16,B,We also assessed the positional accuracy of the data.,,found,1.0,2.0,,
+GPT,17,B,Identified Buildings and Experience in OSM of the Remote Mappers,,found,1.0,5.0,,
+GPT,18,B,"assessing data completeness, assessing positional accuracy",,found,1.0,5.0,,
+GPT,19,B,nomenclature and area of coverage,,found,1.0,3.0,,
+GPT,19,B,areas of overlap to identify eventual existing inconsistencies,,found,1.0,3.0,,
+GPT,21,B,approximately 61.8% of the entire study site was covered by relevant OSM data used as labels,,found,1.0,6.0,,
+GPT,22,B,OSM participation and retention,,found,1.0,16.0,,
+GPT,22,B,worldwide spatial distribution of changesets,,found,1.0,14.0,,
+GPT,23,B,assess the suitability of using OSM data,,found,1.0,1.0,,
+GPT,20,B,extrinsic quality results were then analyzed with intrinsic quality indicators,,found,1.0,59.0,,
+GPT,20,B,version and last modified date,,found,1.0,48.0,,
+GPT,20,B,total road length and road density,,found,1.0,48.0,,
+GPT,20,B,impacts of data import,,found,1.0,46.0,,
+GPT,20,B,"London, Ontario, Canada",,skip,,,,
+GPT,24,B,The intrinsic indicators we considered were all related to individual buildings,,found,1.0,6.0,,
+GPT,24,B,compute radial distances between homologous buildings to measure the similarity of their shapes,,found,1.0,6.0,,
+GPT,25,B,All building footprints were created by the authors beforehand,,found,1.0,7.0,,
+GPT,26,B,Multiple regression analyses were performed using the five trust indicators as independent variables,,partial,0.5,5.0,,
+GPT,26,B,OSM data of names for mountain peaks in Japan,,partial,0.5,4.0,,
+GPT,27,B,the outputs of a survey and two workshops involving members of NMAs,,found,1.0,2.0,,
+GPT,27,B,This latter estimate was inferred from studies on geometrical accuracy,,found,1.0,4.0,,
+GPT,28,B,all created changesets of the OSM project,,found,1.0,13.0,,
+GPT,29,B,extracted from the OSM database,,found,1.0,2.0,,
+Gemini,2,B,documents and analyzes the events that led to the implementation of the rate limit,,found,1.0,1.0,,
+Gemini,2,B,13 new accounts...279 changesets,,NOT_IN_PDF,0.0,,,
+Gemini,2,B,unusable in many contexts,,found,1.0,1.0,,
+Gemini,3,B,data quality analysis,,skip,,,,
+Gemini,3,B,total number of given nodes (TNN),,found,1.0,7.0,,
+Gemini,4,B,spatial-temporal evolution and completeness of OSM building data in China,,found,1.0,1.0,,
+Gemini,4,B," (p1) across provincial/prefectural divisions and 1x1 km2 urban grids, concluding the dataset is ",,NOT_IN_PDF,0.0,,,
+Gemini,5,B,intrinsically assess the VGI quality,,found,1.0,1.0,,
+Gemini,6,B,where and what these corporate editors are mapping,,found,1.0,1.0,,
+Gemini,20,B,", p. 47, 56) and Tags & semantics (",,NOT_IN_PDF,0.0,,,
+Gemini,19,B,good indicator that the classification has some consistency,,found,1.0,4.0,,
+Gemini,24,B,granularity or compactness,,skip,,,,
+Gemini,24,B,all related to individual buildings,,found,1.0,6.0,,
+Gemini,25,B,hybrid import workflow,,skip,,,,
+Gemini,25,B,All building footprints were created by the authors beforehand,,found,1.0,7.0,,
+Gemini,25,B,We could have opted to use real-life OSM,,found,1.0,10.0,,
+Gemini,26,B,names for mountain peaks in Japan,,NOT_IN_PDF,0.33,10.0,,
+Gemini,26,B,"versions, users, confirmations, tag corrections, and rollbacks",,partial,0.75,4.0,,
+Gemini,27,B,was inferred from studies on geometrical accuracy (Girres and Touya 2010; Haklay 2010),,found,1.0,4.0,,
+Gemini,28,B,comprehensive overview,,skip,,,,
+Gemini,29,B,natural language interface,,skip,,,,
+Gemini,29,B,semantic accuracy of the extracted information,,found,1.0,3.0,,
+Gemini,29,B,", p3) NLP model evaluation, not OSM data quality assessment (NONE). Area is NONE for a tool; Ouagadougou (BFA) in Fig. 1 (p3) is only a synthetic GPT prompt example (",,NOT_IN_PDF,0.0,,,

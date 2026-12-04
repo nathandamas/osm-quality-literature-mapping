@@ -1,0 +1,31 @@
+n,type,fam,iso,area
+1,Intrinsic,Contributor / user profile,,(simulação)
+2,Unclassified,Contributor / user profile; Edit & version history,,"ISR (+ LBN, TUR, CYP, GRC, EGY, PSE)"
+3,Intrinsic,Contributor / user profile; Edit & version history; Tags & semantics; Feature density & growth,,DEU
+4,Intrinsic,Feature density & growth,Completeness,CHN
+5,Intrinsic,Contributor / user profile; Edit & version history,,IRN
+6,Unclassified,Contributor / user profile; Edit & version history,,Global
+7,Intrinsic,Edit & version history; Temporal currency; Feature density & growth; Tags & semantics; Geometry & morphology,Completeness,DEU
+8,Intrinsic,Tags & semantics; Topology & logical rules,Thematic / attribute accuracy,DEU
+9,Unclassified,,Completeness,GBR (exemplo)
+10,Intrinsic,Tags & semantics; Topology & logical rules,Logical consistency; Completeness (attribute),GRC; DEU; FRA; NLD; AUT; CHE
+11,Intrinsic,Edit & version history,,(sem texto)
+12,Intrinsic,Feature density & growth; Edit & version history; Contributor / user profile,,Global
+13,Extrinsic,,Thematic / attribute accuracy,AUT
+14,Extrinsic,,Completeness,CHN
+15,Extrinsic,,Completeness; Positional accuracy; Thematic / attribute accuracy,BRA
+16,Hybrid,Contributor / user profile; Edit & version history; Temporal currency; Tags & semantics,Thematic / attribute accuracy; Completeness; Positional accuracy,CZE
+17,Extrinsic,,Positional accuracy; Completeness,NPL
+18,Extrinsic,,Completeness; Positional accuracy,IRN
+19,Extrinsic,,Thematic / attribute accuracy; Completeness,PRT
+20,Hybrid,Edit & version history,Completeness; Positional accuracy; Thematic / attribute accuracy; Lineage,CAN
+21,Unclassified,Tags & semantics,Thematic / attribute accuracy (do produto),EU (regional)
+22,Unclassified,Contributor / user profile,,USA
+23,Unclassified,Contributor / user profile; Edit & version history,Completeness,SDN
+24,Hybrid,Geometry & morphology,Positional accuracy,FRA
+25,Unclassified,Contributor / user profile,,NOR
+26,Hybrid,Edit & version history; Contributor / user profile; Tags & semantics,Thematic / attribute accuracy,JPN
+27,Unclassified,,,Europa (19 países)
+28,Unclassified,,,Global
+29,Unclassified,,,(nenhuma)
+30,Unclassified,,,(sem texto)

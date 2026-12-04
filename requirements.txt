@@ -1,0 +1,8 @@
+# Tested with Python 3.11
+pandas>=2.0
+numpy>=1.24
+openpyxl>=3.1
+matplotlib>=3.7
+geopandas>=0.14,<1.0   # fig4_heatmap_and_draft_map.py and build_map_data_for_qgis.py use the bundled 'naturalearth_lowres' dataset, removed in geopandas 1.0
+shapely>=2.0
+pycountry>=22.3        # Level 1 screening only

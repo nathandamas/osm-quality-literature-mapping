@@ -1,0 +1,5 @@
+field,n,GPT_Y,Gem_Y,both_Y,either_Y,both_Y_pct,GPT_Y_pct,Gem_Y_pct,both_YorPartial,models_agree_pct,kappa
+type,27,13,14,11,16,41,48,52,11,81,0.63
+families,27,10,11,7,14,26,37,41,16,67,0.5
+iso,27,6,7,6,7,22,22,26,13,93,0.88
+area,27,18,18,17,19,63,67,67,17,93,0.83

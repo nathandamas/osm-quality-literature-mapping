@@ -6,6 +6,18 @@ Data, code and validation material for the paper
 
 Graduate Program in Geodetic Sciences (PPGCG), Federal University of Paraná (UFPR), Curitiba, Brazil.
 
+## Contents
+
+- [What the study does](#what-the-study-does)
+- [Repository structure](#repository-structure)
+- [Reproducing the results](#reproducing-the-results)
+- [Validation material](#validation-material)
+- [What is not included, and why](#what-is-not-included-and-why)
+- [Use of AI tools](#use-of-ai-tools)
+- [Licence](#licence)
+- [Citation](#citation)
+- [Funding](#funding)
+
 ## What the study does
 
 The study maps two decades (2008–2026) of research on the quality of OpenStreetMap (OSM) and volunteered geographic information (VGI) in two levels.
@@ -16,8 +28,9 @@ The study maps two decades (2008–2026) of research on the quality of OpenStree
 
 ## Repository structure
 
-| Folder | Content |
+| Folder or file | Content |
 |---|---|
+| Root | `run_all.sh` (reproduces the results), `requirements.txt`, `CITATION.cff`, `LICENSE` (code, MIT) and `LICENSE-DATA` (data, figures and documentation, CC BY 4.0). |
 | `data/level1/` | `zotero_metadata.csv`: bibliographic metadata of the 482 records (no abstracts). `level1_screening.csv`: Level 1 output with detected categories, scores and priority (abstract-derived text columns removed). |
 | `data/level2/` | `notebook_extraction.xlsx`: raw Gemini Notebook extraction (302 rows; sheet `Referências de fontes` lists the source files). `coded_studies.csv` and `OSM_quality_L2_coded.xlsx`: the 281 coded studies, removed duplicates, codebook and Level 1 screening. `codebook.csv`: keyword rules. |
 | `code/level1/` | `level1_screening.py`: headless export of the Level 1 notebook. |
@@ -46,10 +59,13 @@ Figure 2 was finalised by the authors in QGIS from `qgis/dados/mapa_fig2.gpkg`, 
 | File | Content |
 |---|---|
 | `validation_sample.csv` | The 30 sampled studies and the coding that was checked. |
+| `coding_to_check_30.csv` | The coding of the 30 sampled studies in the form given to the models. |
+| `validation_workbook.xlsx` | Working workbook of the validation (sample, coded studies, codebook, Level 1 screening and the separate Claude classification); read by `code/validation/`. |
 | `prompt_validation_ChatGPT_Gemini.md` | Guide and prompts given to the two models (in Portuguese and English). |
 | `llm_outputs_raw/` | Answers as returned by each model; `file_index.json` says which files are GPT and which are Gemini. |
 | `llm_outputs_parsed/` | Stage A and stage B tables of each model. |
 | `quote_check.csv` | Result of matching each quoted passage against the full text. 225 of 241 quotes were found verbatim. |
+| `approach_comparison.csv` | Assessment approach of each sampled study: as coded, by each model in stages A and B, and by Claude. |
 | `agreement_summary.csv` | Agreement of each model with the coding, by field, and Cohen's κ between the models. |
 | `validation_consolidated.xlsx` | All of the above in one workbook, including the studies on which the two models disagree. |
 | `claude_independent_classification.csv` | A third classification of the assessment approach, made by Claude (Anthropic) from the same full texts. It is not independent of the coding pipeline, which was also written with Claude, and it was not used in the paper's figures. |
@@ -68,7 +84,16 @@ Google Gemini Notebook (formerly NotebookLM) extracted the study characteristics
 
 ## Licence
 
-Code: MIT (see `LICENSE`). Data and documentation: Creative Commons Attribution 4.0 International (CC BY 4.0).
+| Material | Licence |
+|---|---|
+| Code (`code/`, `run_all.sh`) | MIT, see [`LICENSE`](LICENSE) |
+| Data, validation material, figures, QGIS project and documentation (`data/`, `validation/`, `figures/`, `qgis/`, this README) | Creative Commons Attribution 4.0 International (CC BY 4.0), see [`LICENSE-DATA`](LICENSE-DATA) |
+
+The licences cover only the authors' own contributions. They do not cover:
+
+- the bibliographic metadata (titles, author names, venues, DOIs) of the studies analysed, which describe third-party works;
+- the short passages quoted from those studies in `validation/` (at most 31 words each, some followed by an English translation), included only to verify the coding; copyright remains with the rights holders;
+- the country boundaries in `qgis/dados/mapa_fig2.gpkg`, which come from Natural Earth (public domain; Made with Natural Earth, naturalearthdata.com).
 
 ## Citation
 

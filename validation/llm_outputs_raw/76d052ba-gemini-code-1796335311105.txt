@@ -1,0 +1,2 @@
+n	type_ok	correct_type	families_ok	correct_families	iso_ok	correct_iso	area_ok	correct_area	B_justification
+20	Y		partial	Edit & version history; Tags & semantics; Temporal currency	Y		N	CAN	Type and ISO elements match (extrinsic vs DMTI + intrinsic metadata, p. 47, 55, 59). Families coded misses Temporal currency ("last modified date"/"days", p. 47, 56) and Tags & semantics ("source" tag, p. 47, 55). Area erroneously adds GBR; study area is Canada including London, Ontario (p. 30, 47).

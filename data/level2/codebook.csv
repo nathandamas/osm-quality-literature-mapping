@@ -1,0 +1,17 @@
+kind,label,rule (keywords matched in the extracted text)
+Family,Edit & version history,"versions, edits, revisions, changesets, rollbacks, modification history"
+Family,Tags & semantics,"tags/keys/values, attributes, names/toponyms, semantic similarity"
+Family,Contributor / user profile,"contributor counts, experience, mapping days, reputation/trust, editor software"
+Family,Feature density & growth,"feature counts/density, cumulative growth, saturation/logistic curves, lengths"
+Family,Geometry & morphology,"shape, vertices, node distance, compactness, sinuosity, perimeter, footprints"
+Family,Topology & logical rules,"topology, connectivity, overlaps, intersections, consistency rules"
+Family,Temporal currency,"last edit, feature age, recency, timestamps, update frequency, decay"
+ISO element,Completeness,"completeness, omission, commission, coverage"
+ISO element,Positional accuracy,"positional/geometric/spatial accuracy, relative precision"
+ISO element,Thematic / attribute accuracy,"thematic, attribute, classification, semantic accuracy"
+ISO element,Logical consistency,logical/topological consistency
+ISO element,Temporal quality,"temporal accuracy, up-to-dateness, currency, timeliness"
+ISO element,Usability / fitness for purpose,"usability, fitness for purpose"
+ISO element,Lineage,"lineage, provenance"
+Note,Source of coded text,"Columns type, intrinsic_params, iso and area were extracted from full texts by NotebookLM (LLM) and coded here by keyword rules. Both steps need human validation (see validation_sample)."
+Note,v2 changes,"Rows matched to the Zotero export (Silvana, 482 records): 3 residual duplicates removed (281 studies); year from Zotero Publication Year (Al-Bakri: 2015 from Crossref, Zotero had DOI registration year 2023); zotero_key and level1_priority added. validation_sample unchanged from v1 (none of its rows was affected)."
