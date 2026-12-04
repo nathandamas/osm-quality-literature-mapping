@@ -97,7 +97,7 @@ ax.tick_params(length=0); ax.xaxis.tick_top()
 for sp in ax.spines.values(): sp.set_visible(False)
 ax.set_xticks(np.arange(-.5,len(iso),1), minor=True); ax.set_yticks(np.arange(-.5,len(M),1), minor=True)
 ax.grid(which='minor', color='white', linewidth=1.5); ax.tick_params(which='minor', length=0)
-ax.text(0, -0.06, f'Cells: studies using an intrinsic parameter family (rows) to assess an ISO 19157-1 quality element (columns); *not a quality element in ISO 19157-1:2023. n = {len(s)} studies reporting intrinsic parameters; a study can fall in several cells.',
+ax.text(0, -0.06, f'Cells: studies using an intrinsic indicator family (rows) to assess an ISO 19157-1 quality element (columns); *not a quality element in ISO 19157-1:2023. n = {len(s)} studies reporting intrinsic indicators; a study can fall in several cells.',
         transform=ax.transAxes, fontsize=5.8, color=TXT2, va='top', wrap=True)
 save(fig, 'fig3_heatmap_families_iso')
 
@@ -113,7 +113,7 @@ for i,(fname,row) in enumerate(sh.iterrows()):
     for p,c,mk in zip(per,pc,['o','s','D']):
         ax.plot(row[p], i, mk, ms=5, color=c, mec='white', mew=0.8, zorder=3)
 ax.set_yticks(range(len(sh))); ax.set_yticklabels(sh.index, fontsize=6.5)
-ax.set_xlabel('Share of studies with intrinsic parameters (%)', fontsize=6.5); ax.tick_params(axis='x', labelsize=6.5); ax.set_xlim(0, max(60, sh.values.max()*1.1))
+ax.set_xlabel('Share of studies with intrinsic indicators (%)', fontsize=6.5); ax.tick_params(axis='x', labelsize=6.5); ax.set_xlim(0, max(60, sh.values.max()*1.1))
 ax.xaxis.grid(True, color=GRID, lw=0.6); ax.set_axisbelow(True)
 for sp in ['top','right','left']: ax.spines[sp].set_visible(False)
 ax.tick_params(axis='y', length=0)

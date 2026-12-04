@@ -2,11 +2,11 @@
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24835874.svg)](https://doi.org/10.5281/zenodo.24835874)
 
-Archived version (v1.0.0): https://doi.org/10.5281/zenodo.24835874
+Archived on Zenodo: https://doi.org/10.5281/zenodo.24835874 (version 1.0.0; later versions are listed on the record page). Current version: 1.1.0 (see [`CHANGELOG.md`](CHANGELOG.md)).
 
 Data, code and validation material for the paper
 
-> Antonio, N.D. and Camboim, S.P. *What collaborative mapping can teach about the quality of geospatial big data in the era of artificial intelligence*. Full paper submitted to the 33rd International Cartographic Conference (ICC 2027), Warsaw, Poland.
+> Antonio, N.D. and Camboim, S.P. *Geospatial data quality in the age of artificial intelligence: lessons from collaborative mapping*. Full paper submitted to the 33rd International Cartographic Conference (ICC 2027), Warsaw, Poland.
 
 Graduate Program in Geodetic Sciences (PPGCG), Federal University of Paraná (UFPR), Curitiba, Brazil.
 
@@ -26,17 +26,18 @@ Graduate Program in Geodetic Sciences (PPGCG), Federal University of Paraná (UF
 
 The study maps two decades (2008–2026) of research on the quality of OpenStreetMap (OSM) and volunteered geographic information (VGI) in two levels.
 
-- **Level 1 (bibliographic screening):** 482 records exported from Zotero were cleaned and screened in Python. A priority score selected 278 records (166 high, 112 medium priority) for full-text reading.
-- **Level 2 (full-text characterisation):** the full texts were loaded as 291 sources into Google Gemini Notebook (formerly NotebookLM). For each study, the notebook extracted the assessment approach, intrinsic parameters, analytical methods, ISO 19157 quality elements, study area and main finding (302 rows). After removing duplicates, 281 unique studies remain. The extracted text was then coded with transparent keyword rules into parameter families, ISO 19157-1 quality elements, periods and countries.
+- **Level 1 (bibliographic screening):** 482 records (2008–2026) were consolidated in Zotero from Scopus, Web of Science, Google Scholar, LeapSpace, ResearchRabbit, citation chasing and targeted screening of OSM Science proceedings (search cut-off: 30 September 2026), then cleaned and screened in Python. A priority score selected 278 records (166 high, 112 medium priority) for full-text reading.
+- **Level 2 (full-text characterisation):** NotebookLM supported the structured extraction of information from 291 full-text sources. For each study, the extraction recorded the assessment approach, intrinsic indicators, analytical methods, ISO 19157 quality elements, study area and main finding (302 rows). After removing duplicates, 281 unique studies remain. The extracted text was then coded with transparent keyword rules into indicator families, ISO 19157-1 quality elements, periods and countries.
+- **Terminology:** the paper calls the measures derived from the data themselves *intrinsic indicators*. Column names, file names and code use the earlier term *parameter* (for example `intrinsic_params`, `fam_*`); both refer to the same thing.
 - **Validation:** a stratified random sample of 30 studies (27 with full text) was checked by two further language models (GPT-6.2 in ChatGPT and Gemini 4 Neon). Each model first extracted the fields without seeing the coding (stage A) and then judged the coding, quoting passage and page (stage B). Every quote was matched automatically against the PDFs.
 
 ## Repository structure
 
 | Folder or file | Content |
 |---|---|
-| Root | `run_all.sh` (reproduces the results), `requirements.txt`, `CITATION.cff`, `LICENSE` (code, MIT) and `LICENSE-DATA` (data, figures and documentation, CC BY 4.0). |
+| Root | `run_all.sh` (reproduces the results), `requirements.txt`, `CITATION.cff`, `CHANGELOG.md`, `LICENSE` (code, MIT) and `LICENSE-DATA` (data, figures and documentation, CC BY 4.0). |
 | `data/level1/` | `zotero_metadata.csv`: bibliographic metadata of the 482 records (no abstracts). `level1_screening.csv`: Level 1 output with detected categories, scores and priority (abstract-derived text columns removed). |
-| `data/level2/` | `notebook_extraction.xlsx`: raw Gemini Notebook extraction (302 rows; sheet `Referências de fontes` lists the source files). `coded_studies.csv` and `OSM_quality_L2_coded.xlsx`: the 281 coded studies, removed duplicates, codebook and Level 1 screening. `codebook.csv`: keyword rules. |
+| `data/level2/` | `notebook_extraction.xlsx`: raw NotebookLM extraction (302 rows; sheet `Referências de fontes` lists the source files). `coded_studies.csv` and `OSM_quality_L2_coded.xlsx`: the 281 coded studies, removed duplicates, codebook and Level 1 screening. `codebook.csv`: keyword rules. |
 | `code/level1/` | `level1_screening.py`: headless export of the Level 1 notebook. |
 | `code/level2/` | Cleaning and keyword coding (01), matching to Level 1 (02), duplicate removal and publication years (03), every number reported in the paper (04). |
 | `code/figures/` | Figures 1, 3 and 4, a draft world map, the data layer for the QGIS map (Figure 2), and `export_figure_data_xlsx.py`, which writes the data behind Figures 1, 3 and 4 to an Excel workbook. |
@@ -52,7 +53,7 @@ pip install -r requirements.txt
 bash run_all.sh
 ```
 
-`run_all.sh` rebuilds the Level 2 coding from the raw extraction, writes every number reported in the paper to `outputs/paper_numbers.txt` (and the same numbers restricted to the 268 studies prioritised at Level 1 to `outputs/paper_numbers_strict.txt`), redraws Figures 1, 3 and 4 in `outputs/final/` and rebuilds the QGIS layer in `qgis/dados/`. Expected headline numbers: 281 studies, of which 120 were coded as intrinsic, 69 as extrinsic, 62 as hybrid and 30 as unclassified.
+`run_all.sh` rebuilds the Level 2 coding from the raw extraction, writes every number reported in the paper to `outputs/paper_numbers.txt` (and the same numbers restricted to the 268 studies prioritised at Level 1 to `outputs/paper_numbers_strict.txt`), redraws Figures 1, 3 and 4 in `outputs/final/` (the file names of Figures 3 and 4 keep the word "parameter" from earlier drafts) and rebuilds the QGIS layer in `qgis/dados/`. Expected headline numbers: 281 studies, of which 120 were coded as intrinsic, 69 as extrinsic, 62 as hybrid and 30 as unclassified.
 
 The Level 1 script needs the full Zotero export, including abstracts, which is not redistributed (see below). Its output is provided in `data/level1/level1_screening.csv`.
 
@@ -84,7 +85,7 @@ Figure 2 was finalised by the authors in QGIS from `qgis/dados/mapa_fig2.gpkg`, 
 
 ## Declaration of AI use
 
-During the preparation of this work, the authors used Google Gemini Notebook to extract study characteristics, ChatGPT (GPT-6.2) and Gemini (Gemini 4 Neon) to check the validation sample, and Claude (Claude Opus 5.5) for helping with the code, format checking, and language editing and refining. After using these tools, the authors reviewed and edited the content as needed and take full responsibility for the content of the publication.
+NotebookLM supported structured information extraction from the selected full texts and supplementary reference discovery. ChatGPT (GPT-6.2) and Gemini (Gemini 4 Neon) supported the sample audit; Claude (Claude Opus 5.5) supported code, formatting and language revision. The authors formulated the questions, interpreted the literature and are responsible for the manuscript and its conclusions.
 
 Model-extracted fields can contain errors; see the validation material and the limitations section of the paper.
 
@@ -107,18 +108,18 @@ If you use this material, please cite the paper and the repository.
 
 **Paper**
 
-> Antonio, N.D. and Camboim, S.P. (submitted). What collaborative mapping can teach about the quality of geospatial big data in the era of artificial intelligence. Full paper submitted to the 33rd International Cartographic Conference (ICC 2027), Warsaw, Poland.
+> Antonio, N.D. and Camboim, S.P. (submitted). Geospatial data quality in the age of artificial intelligence: lessons from collaborative mapping. Full paper submitted to the 33rd International Cartographic Conference (ICC 2027), Warsaw, Poland.
 
 **Repository (data and code)**
 
-> Antonio, N.D. and Camboim, S.P., 2026. Quality assessment in collaborative mapping: literature-mapping data and code. Version 1.0.0 [data set and code]. Zenodo. https://doi.org/10.5281/zenodo.24835874
+> Antonio, N.D. and Camboim, S.P., 2026. Quality assessment in collaborative mapping: literature-mapping data and code. Version 1.1.0 [data set and code]. Zenodo. https://doi.org/10.5281/zenodo.24835874
 
 BibTeX:
 
 ```bibtex
 @unpublished{antonio_camboim_icc2027,
   author = {Antonio, Nathan Damas and Camboim, Silvana Philippi},
-  title  = {What collaborative mapping can teach about the quality of geospatial big data in the era of artificial intelligence},
+  title  = {Geospatial data quality in the age of artificial intelligence: lessons from collaborative mapping},
   note   = {Full paper submitted to the 33rd International Cartographic Conference (ICC 2027), Warsaw, Poland},
   year   = {2026}
 }
@@ -126,7 +127,7 @@ BibTeX:
 @misc{antonio_camboim_2026_repository,
   author       = {Antonio, Nathan Damas and Camboim, Silvana Philippi},
   title        = {Quality assessment in collaborative mapping: literature-mapping data and code},
-  version      = {1.0.0},
+  version      = {1.1.0},
   year         = {2026},
   publisher    = {Zenodo},
   doi          = {10.5281/zenodo.24835874},
@@ -134,7 +135,7 @@ BibTeX:
 }
 ```
 
-The source code is developed at https://github.com/nathandamas/osm-quality-literature-mapping; version 1.0.0 is archived at https://doi.org/10.5281/zenodo.24835874. The same information is in [`CITATION.cff`](CITATION.cff), which GitHub shows as "Cite this repository". These references will be updated with the proceedings reference once the paper is published.
+The source code is developed at https://github.com/nathandamas/osm-quality-literature-mapping; all versions are archived on Zenodo, starting at https://doi.org/10.5281/zenodo.24835874. The same information is in [`CITATION.cff`](CITATION.cff), which GitHub shows as "Cite this repository". These references will be updated with the proceedings reference once the paper is published.
 
 ## Funding
 

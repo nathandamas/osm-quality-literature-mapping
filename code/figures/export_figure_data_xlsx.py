@@ -80,10 +80,10 @@ lines = [
     ('Counts are values; totals and percentages are formulas.', F),
     ('', F),
     ('Fig1: studies per year by assessment approach (stacked columns).', F),
-    ('Fig3a: intrinsic parameters, % of studies reporting intrinsic parameters in each period.', F),
+    ('Fig3a: intrinsic indicators, % of studies reporting intrinsic indicators in each period.', F),
     ('Fig3b: analytical methods, % of all studies in each period.', F),
     ('  Figure 3 is a dot plot in the paper; Excel has no equivalent chart, so the same numbers are drawn as horizontal bars.', F),
-    ('Fig4: studies using each intrinsic parameter family (rows) to assess each ISO 19157-1 quality element (columns), drawn as a colour-scaled table.', F),
+    ('Fig4: studies using each intrinsic indicator family (rows) to assess each ISO 19157-1 quality element (columns), drawn as a colour-scaled table.', F),
     ('  Row and column n count distinct studies, so they are not sums of the cells (a study can fall in several cells).', F),
     ('  * Usability and lineage are not quality elements in ISO 19157-1:2023.', F),
     ('', F),
@@ -169,8 +169,8 @@ def lifecycle_sheet(name, title, base, column, rules, denom_label, panel_title):
 
 
 s = d[d.has_intrinsic_params]
-ws3a = lifecycle_sheet('Fig3a', 'Figure 3a. Intrinsic parameters by period', s, 'intrinsic_params', P,
-                       'Studies reporting intrinsic parameters (n)', '(a) Intrinsic parameters, % of studies reporting them')
+ws3a = lifecycle_sheet('Fig3a', 'Figure 3a. Intrinsic indicators by period', s, 'intrinsic_params', P,
+                       'Studies reporting intrinsic indicators (n)', '(a) Intrinsic indicators, % of studies reporting them')
 ws3b = lifecycle_sheet('Fig3b', 'Figure 3b. Analytical methods by period', d, 'method', M,
                        'All studies (n)', '(b) Analytical methods, % of all studies')
 ws3a.cell(row=26, column=6, value='Published figure (panels a and b):').font = FN
@@ -178,7 +178,7 @@ add_png(ws3a, 'fig3_parameter_lifecycle.png', 'F27', 820)
 
 # ---------------- Fig4 ----------------
 ws = wb.create_sheet('Fig4')
-ws['A1'] = 'Figure 4. Intrinsic parameter families by ISO 19157-1 quality element (studies)'; ws['A1'].font = FT
+ws['A1'] = 'Figure 4. Intrinsic indicator families by ISO 19157-1 quality element (studies)'; ws['A1'].font = FT
 fam = [c for c in d.columns if c.startswith('fam_')]
 iso = ['iso_Completeness', 'iso_Positional accuracy', 'iso_Thematic / attribute accuracy', 'iso_Logical consistency',
        'iso_Temporal quality', 'iso_Usability / fitness for purpose', 'iso_Lineage']
@@ -189,7 +189,7 @@ Mx = pd.DataFrame({i[4:]: [int((s[f] & s[i]).sum()) for f in fam] for i in iso},
 rowtot = pd.Series([int(s[f].sum()) for f in fam], index=Mx.index)
 Mx = Mx.loc[rowtot.sort_values(ascending=False).index]; rowtot = rowtot.loc[Mx.index]
 coltot = [int(s[i].sum()) for i in iso]
-ws.cell(row=3, column=1, value='Parameter family')
+ws.cell(row=3, column=1, value='Indicator family')
 for j, i in enumerate(iso, 2): ws.cell(row=3, column=j, value=SHORT[i[4:]])
 ws.cell(row=3, column=2 + len(iso), value='Studies with the family (n)')
 style_header(ws, 3, 1, 2 + len(iso))
@@ -209,14 +209,14 @@ ws.conditional_formatting.add(rng, ColorScaleRule(start_type='num', start_value=
                                                   end_type='num', end_value=vmax, end_color='352972'))
 thr = round(0.55 * int(Mx.values.max()), 2)
 ws.conditional_formatting.add(rng, FormulaRule(formula=[f'B4>{thr}'], font=Font(name=FONT, color='FFFFFF')))
-notes = [f'n = {len(s)} studies reporting intrinsic parameters. Row and column n count distinct studies, so they are not sums of the cells.',
+notes = [f'n = {len(s)} studies reporting intrinsic indicators. Row and column n count distinct studies, so they are not sums of the cells.',
          '* Not a quality element in ISO 19157-1:2023.']
 for k, t in enumerate(notes): ws.cell(row=lr + 3 + k, column=1, value=t).font = FN
 ws.column_dimensions['A'].width = 30
 for j in range(2, 3 + len(iso)): ws.column_dimensions[get_column_letter(j)].width = 14
 ws.row_dimensions[3].height = 30
 ws.cell(row=lr + 6, column=1, value='Published figure:').font = FN
-add_png(ws, 'fig3_heatmap_families_iso.png', f'A{lr + 7}', 820)
+add_png(ws, 'fig4_heatmap_families_iso.png', f'A{lr + 7}', 820)
 
 for w in wb.worksheets:
     w.page_setup.orientation = 'landscape'; w.page_setup.fitToWidth = 1; w.page_setup.fitToHeight = 0

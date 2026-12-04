@@ -32,7 +32,7 @@ def panel(ax,T,title,xmax):
     ax.set_xlim(0,xmax); ax.xaxis.grid(True,color='#e6e6e6',lw=0.6); ax.set_axisbelow(True)
     for sp in ['top','right','left']: ax.spines[sp].set_visible(False)
     ax.set_title(title,fontsize=7,loc='left',color='#191919',pad=4); ax.tick_params(axis='x',labelsize=6.5)
-panel(a1,A,'(a) Intrinsic parameters, % of studies reporting them',50)
+panel(a1,A,'(a) Intrinsic indicators, % of studies reporting them',50)
 panel(a2,B,'(b) Analytical methods, % of all studies',30)
 
 h=[Line2D([],[],marker=m,ls='',color=c,mec='white',ms=5,label=f'{p} (a: n = {ns[p]}; b: n = {na[p]})') for p,c,m in zip(per,pc,mk)]

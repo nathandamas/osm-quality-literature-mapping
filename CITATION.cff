@@ -10,12 +10,12 @@ authors:
     given-names: Silvana Philippi
     orcid: "https://orcid.org/0000-0003-3557-5341"
     affiliation: "Graduate Program in Geodetic Sciences (PPGCG), Federal University of Paraná (UFPR)"
-version: 1.0.0
+version: 1.1.0
 doi: "10.5281/zenodo.24835874"
 identifiers:
   - type: doi
     value: "10.5281/zenodo.24835874"
-    description: "Zenodo archive of version 1.0.0"
+    description: "Zenodo archive (version 1.0.0; later versions are listed on the record page)"
   - type: url
     value: "https://github.com/nathandamas/osm-quality-literature-mapping"
     description: "Source repository"
@@ -33,7 +33,7 @@ keywords:
   - intrinsic quality
 preferred-citation:
   type: conference-paper
-  title: "What collaborative mapping can teach about the quality of geospatial big data in the era of artificial intelligence"
+  title: "Geospatial data quality in the age of artificial intelligence: lessons from collaborative mapping"
   authors:
     - family-names: Antonio
       given-names: Nathan Damas
