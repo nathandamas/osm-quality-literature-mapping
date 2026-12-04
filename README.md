@@ -1,8 +1,8 @@
 # Quality assessment in collaborative mapping: literature-mapping data and code
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24835874.svg)](https://doi.org/10.5281/zenodo.24835874)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24846429.svg)](https://doi.org/10.5281/zenodo.24846429) 
 
-Archived on Zenodo: https://doi.org/10.5281/zenodo.24835874 (version 1.0.0; later versions are listed on the record page). Current version: 1.1.0 (see [`CHANGELOG.md`](CHANGELOG.md)).
+Archived on Zenodo:  https://doi.org/10.5281/zenodo.24846429 (version 1.0.0; later versions are listed on the record page). Current version: 1.1.0 (see [`CHANGELOG.md`](CHANGELOG.md)).
 
 Data, code and validation material for the paper
 
